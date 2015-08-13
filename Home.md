@@ -8,4 +8,4 @@ Converters from other formats to tapson:
 
 Human-readable result formatters that take tapson input:
 
-- [tap-show-list](https://github.com/anko/tapson-show-list)
+- [tapson-show-list](https://github.com/anko/tapson-show-list)
