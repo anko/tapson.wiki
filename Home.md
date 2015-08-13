@@ -2,7 +2,7 @@ Test harnesses that output tapson:
 
  - [tapsoneer](https://github.com/anko/tapsoneer) (Node.js)
 
-Converters from another formats to tapson:
+Converters from other formats to tapson:
 
 - [tap-to-tapson](https://github.com/anko/tap-to-tapson) (Node.js)
 
